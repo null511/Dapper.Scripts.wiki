@@ -5,7 +5,7 @@ _**Dapper.Scripts**_ is an extension of **[Dapper](https://github.com/StackExcha
 - [From Directory](Add-From-Directory)
 - [From File](Add-From-File)
 
-### Examples
+## Examples
 It is common to see developers put SQL code directly within C# code using strings. While this works fine, we lose syntax highlighting, intellisense, and code readability.
 
 ```c#
